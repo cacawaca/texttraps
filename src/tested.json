@@ -1,0 +1,368 @@
+{
+  "date": "2026-12-22",
+  "versions": {
+    "node": "22.20.0",
+    "icu": "77.1",
+    "unicode": "16.0",
+    "python": "3.14.0",
+    "pythonUnicode": "16.0.0",
+    "sqlite": "3.50.4"
+  },
+  "results": [
+    {
+      "id": "js-word-class",
+      "status": "ok"
+    },
+    {
+      "id": "js-word-boundary",
+      "status": "ok"
+    },
+    {
+      "id": "js-word-boundary-inside",
+      "status": "ok"
+    },
+    {
+      "id": "py-word-class",
+      "status": "ok"
+    },
+    {
+      "id": "regex-yo",
+      "status": "ok"
+    },
+    {
+      "id": "digit-class",
+      "status": "ok"
+    },
+    {
+      "id": "no-spaces",
+      "status": "ok"
+    },
+    {
+      "id": "sentence-split",
+      "status": "ok"
+    },
+    {
+      "id": "wordcloud-hindi",
+      "status": "ok",
+      "packages": {
+        "wordcloud": "1.9.6"
+      }
+    },
+    {
+      "id": "rouge-zero",
+      "status": "ok",
+      "packages": {
+        "rouge-score": "0.1.2"
+      }
+    },
+    {
+      "id": "bleu-chinese",
+      "status": "ok",
+      "packages": {
+        "sacrebleu": "2.6.0"
+      }
+    },
+    {
+      "id": "wer-chinese",
+      "status": "ok",
+      "packages": {
+        "jiwer": "4.0.0"
+      }
+    },
+    {
+      "id": "sklearn-hindi",
+      "status": "ok",
+      "packages": {
+        "scikit-learn": "1.10.0"
+      }
+    },
+    {
+      "id": "strip-accents-damage",
+      "status": "ok"
+    },
+    {
+      "id": "lunr-empty",
+      "status": "ok",
+      "packages": {
+        "lunr": "2.3.9"
+      }
+    },
+    {
+      "id": "slug-empty",
+      "status": "ok"
+    },
+    {
+      "id": "slug-w",
+      "status": "ok"
+    },
+    {
+      "id": "slug-packages",
+      "status": "ok",
+      "packages": {
+        "slugify": "1.6.9",
+        "github-slugger": "2.0.0"
+      }
+    },
+    {
+      "id": "django-slugify",
+      "status": "ok",
+      "packages": {
+        "django": "6.1.4"
+      }
+    },
+    {
+      "id": "ascii-ignore",
+      "status": "ok"
+    },
+    {
+      "id": "strip-non-ascii",
+      "status": "ok"
+    },
+    {
+      "id": "secure-filename",
+      "status": "ok",
+      "packages": {
+        "werkzeug": "3.1.9"
+      }
+    },
+    {
+      "id": "name-validation",
+      "status": "ok"
+    },
+    {
+      "id": "isalpha-hindi",
+      "status": "ok"
+    },
+    {
+      "id": "email-ascii",
+      "status": "ok"
+    },
+    {
+      "id": "nfc-nfd",
+      "status": "ok"
+    },
+    {
+      "id": "nfd-file-names",
+      "status": "ok"
+    },
+    {
+      "id": "zero-width",
+      "status": "ok"
+    },
+    {
+      "id": "sql-lower",
+      "status": "ok"
+    },
+    {
+      "id": "sql-unique-nocase",
+      "status": "ok"
+    },
+    {
+      "id": "sql-order",
+      "status": "ok"
+    },
+    {
+      "id": "js-sort",
+      "status": "ok"
+    },
+    {
+      "id": "collator-locale",
+      "status": "ok"
+    },
+    {
+      "id": "py-sort",
+      "status": "ok",
+      "packages": {
+        "pyuca": "1.2"
+      }
+    },
+    {
+      "id": "turkish-i-code",
+      "status": "ok"
+    },
+    {
+      "id": "turkish-i-text",
+      "status": "ok"
+    },
+    {
+      "id": "index-after-lower",
+      "status": "ok"
+    },
+    {
+      "id": "compare-lower",
+      "status": "ok"
+    },
+    {
+      "id": "js-title-case",
+      "status": "ok"
+    },
+    {
+      "id": "py-title-case",
+      "status": "ok"
+    },
+    {
+      "id": "js-slice-emoji",
+      "status": "ok"
+    },
+    {
+      "id": "js-lone-surrogate",
+      "status": "ok"
+    },
+    {
+      "id": "length-units",
+      "status": "ok"
+    },
+    {
+      "id": "offsets-py-js",
+      "status": "ok"
+    },
+    {
+      "id": "reverse-split",
+      "status": "ok"
+    },
+    {
+      "id": "byte-limit",
+      "status": "ok"
+    },
+    {
+      "id": "stream-chunks",
+      "status": "ok"
+    },
+    {
+      "id": "content-length",
+      "status": "ok"
+    },
+    {
+      "id": "column-width",
+      "status": "ok"
+    },
+    {
+      "id": "plural-forms",
+      "status": "ok"
+    },
+    {
+      "id": "decimal-comma",
+      "status": "ok"
+    },
+    {
+      "id": "format-then-parse",
+      "status": "ok"
+    },
+    {
+      "id": "format-spaces",
+      "status": "ok"
+    },
+    {
+      "id": "month-case",
+      "status": "ok"
+    },
+    {
+      "id": "day-month-order",
+      "status": "ok"
+    },
+    {
+      "id": "other-calendar",
+      "status": "ok"
+    },
+    {
+      "id": "json-escapes-tokens",
+      "status": "ok",
+      "packages": {
+        "gpt-tokenizer": "4.1.2"
+      }
+    },
+    {
+      "id": "token-estimate",
+      "status": "ok",
+      "packages": {
+        "gpt-tokenizer": "4.1.2"
+      }
+    },
+    {
+      "id": "bom-first-column",
+      "status": "ok"
+    },
+    {
+      "id": "csv-for-excel",
+      "status": "ok"
+    },
+    {
+      "id": "bom-json",
+      "status": "ok"
+    },
+    {
+      "id": "atob-mojibake",
+      "status": "ok"
+    },
+    {
+      "id": "btoa-latin1",
+      "status": "ok"
+    },
+    {
+      "id": "download-name",
+      "status": "ok"
+    },
+    {
+      "id": "multer-name",
+      "status": "ok",
+      "packages": {
+        "multer": "2.5.0"
+      }
+    },
+    {
+      "id": "requests-latin1",
+      "status": "ok",
+      "packages": {
+        "requests": "2.34.2"
+      }
+    },
+    {
+      "id": "urllib-non-ascii",
+      "status": "ok"
+    },
+    {
+      "id": "url-pathname",
+      "status": "ok"
+    },
+    {
+      "id": "file-url-path",
+      "status": "ok"
+    },
+    {
+      "id": "zip-names",
+      "status": "ok"
+    },
+    {
+      "id": "pdf-reportlab",
+      "status": "ok",
+      "packages": {
+        "dejavu-fonts-ttf": "2.37.3",
+        "reportlab": "5.2.0",
+        "pypdf": "7.4.2"
+      }
+    },
+    {
+      "id": "pdf-pdfkit",
+      "status": "ok",
+      "packages": {
+        "pdfkit": "0.21.0",
+        "dejavu-fonts-ttf": "2.37.3"
+      }
+    },
+    {
+      "id": "image-tofu",
+      "status": "ok",
+      "packages": {
+        "dejavu-fonts-ttf": "2.37.3",
+        "pillow": "13.0.0"
+      }
+    },
+    {
+      "id": "bidi-log",
+      "status": "ok",
+      "packages": {
+        "python-bidi": "0.6.12"
+      }
+    }
+  ]
+}

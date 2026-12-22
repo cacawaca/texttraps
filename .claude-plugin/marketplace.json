@@ -1,0 +1,14 @@
+{
+  "name": "texttraps",
+  "description": "Code that keeps working when the text is not English",
+  "owner": {
+    "name": "cacawaca"
+  },
+  "plugins": [
+    {
+      "name": "texttraps",
+      "source": "./",
+      "description": "Tested traps of non-English text in JavaScript, Python and SQL, with the code that works"
+    }
+  ]
+}

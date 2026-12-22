@@ -1,0 +1,41 @@
+{
+  "name": "texttraps",
+  "version": "0.1.0",
+  "description": "Code that silently fails on non-English text, and what to write instead. A tested reference with a runnable proof for every claim, a small scanner and an agent skill.",
+  "type": "module",
+  "bin": {
+    "texttraps": "bin/texttraps.js"
+  },
+  "exports": "./src/index.js",
+  "files": [
+    "bin",
+    "src",
+    "skills",
+    ".claude-plugin",
+    "README.ru.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "docs": "node bin/texttraps.js docs --write"
+  },
+  "keywords": [
+    "unicode",
+    "i18n",
+    "internationalization",
+    "regex",
+    "slug",
+    "linter",
+    "claude-code",
+    "claude-skill",
+    "agent-skills",
+    "cli"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cacawaca/texttraps.git"
+  }
+}
