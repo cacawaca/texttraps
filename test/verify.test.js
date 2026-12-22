@@ -1,7 +1,8 @@
 import assert from 'node:assert/strict';
+import { spawnSync } from 'node:child_process';
 import { mkdirSync, mkdtempSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
-import { join } from 'node:path';
+import { isAbsolute, join, relative } from 'node:path';
 import { after, test } from 'node:test';
 import { findRuntime, proofs, stepsOf, verify } from '../src/index.js';
 
@@ -58,4 +59,10 @@ test('proofs leave no temporary folders', async () => {
   const before = new Set(readdirSync(tmpdir()).filter((name) => /^texttraps-(?!test)/.test(name)));
   await verify(pick('bom-json', 'file-url-path'), { runtime });
   assert.deepEqual(readdirSync(tmpdir()).filter((name) => /^texttraps-(?!test)/.test(name) && !before.has(name)), []);
+});
+
+test('a relative path to Python still works when proofs run in another folder', { skip: !runtime.python && 'Python 3 not found' }, () => {
+  const exe = spawnSync(runtime.python.command[0], [...runtime.python.command.slice(1), '-c', 'import sys; print(sys.executable)'], { encoding: 'utf8' }).stdout.trim();
+  const path = relative(process.cwd(), exe);
+  assert.ok(isAbsolute(findRuntime({ python: path }).python.command[0]));
 });

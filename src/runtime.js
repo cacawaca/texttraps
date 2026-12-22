@@ -15,7 +15,9 @@ print(json.dumps({"python": platform.python_version(), "sqlite": sqlite3.sqlite_
 
 /** The first Python 3 that answers, with its packages. The Microsoft Store placeholder does not answer. */
 function findPython(wanted) {
-  for (const [exe, ...args] of wanted ? [[wanted]] : [['python3'], ['python'], ['py', '-3']]) {
+  // Proofs run in another folder, so a relative path must become absolute; a bare name is looked up on PATH.
+  const named = wanted && /[\\/]/.test(wanted) ? resolve(wanted) : wanted;
+  for (const [exe, ...args] of named ? [[named]] : [['python3'], ['python'], ['py', '-3']]) {
     const result = spawnSync(exe, [...args, '-'], { input: PYTHON_FACTS, encoding: 'utf8', timeout: 30000, windowsHide: true, env: proofEnv() });
     if (result.status === 0) return { command: [exe, ...args], ...JSON.parse(result.stdout) };
   }
