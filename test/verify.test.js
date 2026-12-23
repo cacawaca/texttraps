@@ -16,7 +16,7 @@ const install = (name, code) => {
 const runtime = findRuntime({ modules });
 const pick = (...ids) => proofs.filter((proof) => ids.includes(proof.id));
 
-// A part of the set, to keep the suite short. CI also runs all of them: `node bin/texttraps.js verify`.
+// A part of the set, to keep the suite short. CI also runs all of them: `node cli/texttraps.js verify`.
 const PYTHON_SAMPLE = ['py-word-class', 'sql-lower', 'bom-first-column', 'requests-latin1'];
 
 test('the proofs in JavaScript without packages hold here, and a few in Python', async () => {

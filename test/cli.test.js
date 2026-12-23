@@ -6,7 +6,7 @@ import { join } from 'node:path';
 import { after, test } from 'node:test';
 import { fileURLToPath } from 'node:url';
 
-const bin = fileURLToPath(new URL('../bin/texttraps.js', import.meta.url));
+const bin = fileURLToPath(new URL('../cli/texttraps.js', import.meta.url));
 const run = (...args) => spawnSync(process.execPath, [bin, ...args], { encoding: 'utf8' });
 
 test('bad usage exits with 2', () => {
@@ -32,7 +32,7 @@ test('list filters, also with other letters; show prints the checked value', () 
 });
 
 test('the own source passes the scan', () => {
-  const result = run('scan', fileURLToPath(new URL('../src/verify.js', import.meta.url)), fileURLToPath(new URL('../bin', import.meta.url)));
+  const result = run('scan', fileURLToPath(new URL('../src/verify.js', import.meta.url)), fileURLToPath(new URL('../cli', import.meta.url)));
   assert.equal(result.status, 0, result.stdout);
 });
 

@@ -19,7 +19,7 @@ jobs:
       - uses: actions/setup-node@v7
         with: { node-version: "${{ matrix.node }}" }
       - run: npm test
-      - run: node bin/texttraps.js verify
+      - run: node cli/texttraps.js verify
   proofs:
     runs-on: ubuntu-latest
     steps:
@@ -28,4 +28,4 @@ jobs:
         with: { node-version: 22 }
       - run: npm install --prefix ../packages lunr slugify github-slugger gpt-tokenizer multer pdfkit dejavu-fonts-ttf
       - run: python3 -m venv ../venv && ../venv/bin/pip install rouge-score sacrebleu jiwer scikit-learn wordcloud pyuca django werkzeug requests reportlab pypdf pillow python-bidi
-      - run: node bin/texttraps.js verify --python ../venv/bin/python --modules ../packages/node_modules
+      - run: node cli/texttraps.js verify --python ../venv/bin/python --modules ../packages/node_modules

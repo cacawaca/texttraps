@@ -1,14 +1,14 @@
 {
   "name": "texttraps",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Code that silently fails on non-English text, and what to write instead. A tested reference with a runnable proof for every claim, a small scanner and an agent skill.",
   "type": "module",
   "bin": {
-    "texttraps": "bin/texttraps.js"
+    "texttraps": "cli/texttraps.js"
   },
   "exports": "./src/index.js",
   "files": [
-    "bin",
+    "cli",
     "src",
     "skills",
     ".claude-plugin",
@@ -19,7 +19,7 @@
   },
   "scripts": {
     "test": "node --test",
-    "docs": "node bin/texttraps.js docs --write"
+    "docs": "node cli/texttraps.js docs --write"
   },
   "keywords": [
     "unicode",

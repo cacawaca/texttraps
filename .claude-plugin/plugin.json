@@ -1,6 +1,6 @@
 {
   "name": "texttraps",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Code that silently fails on non-English text (slugs, word counts, search, sorting, truncation, file names, metrics), and what to write instead. Every claim has a runnable proof.",
   "license": "MIT",
   "keywords": [
